@@ -63,6 +63,7 @@ The services do not call each other and there is no database. Every response is 
 | GET | `/api/customers/{id}` | One customer profile with tier and address |
 | GET | `/actuator/health` | Health check used by Cloud Foundry |
 | GET | `/actuator/info` | Spring Boot version, Java runtime, start time, and uptime |
+| GET | `/actuator/metrics/{name}` | Standard Actuator metrics; the gateway dashboard reads `application.ready.time` and `jvm.memory.used` |
 
 Example through the gateway:
 
