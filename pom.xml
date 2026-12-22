@@ -15,7 +15,7 @@
     <name>customer-service</name>
     <description>Customer and member profile service</description>
     <properties>
-        <java.version>11</java.version>
+        <java.version>17</java.version>
     </properties>
     <dependencyManagement>
         <dependencies>
